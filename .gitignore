@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+
+# Environment Variables
+.env
+backend/.env
+
+# Node
+node_modules/
+
+# Vite
+dist/
+
+# VS Code
+.vscode/
