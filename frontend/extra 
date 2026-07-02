@@ -1,0 +1,14 @@
+   
+      <EditUserModal
+        open={showEditModal}
+        onClose={() => setShowEditModal(false)}
+        user={selectedUser}
+        fetchUsers={fetchUsers}
+      />
+
+      <DeleteUserModal
+        open={showDeleteModal}
+        onClose={() => setShowDeleteModal(false)}
+        user={selectedUser}
+        fetchUsers={fetchUsers}
+      />
